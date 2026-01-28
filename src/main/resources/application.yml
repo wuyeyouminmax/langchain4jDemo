@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: demoThree
+openai:
+  chat:
+    base-url: https://dashscope.aliyuncs.com/compatible-mode/v1
+    model: qwen-plus
+    api-key: sk-
+
+server:
+  port: 8080
